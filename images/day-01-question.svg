@@ -1,37 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="t d">
-<title id="t">День непослушного вопроса</title><desc id="d">Слепая каменная статуя, птица и открытая клетка в тёплом золотом свете.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-label="Путник открывает дверь к рассвету">
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10191c"/><stop offset=".55" stop-color="#252a29"/><stop offset="1" stop-color="#090e12"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#d89a5c" stop-opacity=".55"/><stop offset="1" stop-color="#d89a5c" stop-opacity="0"/></radialGradient>
- <linearGradient id="stone" x2=".8" y2="1"><stop stop-color="#b9a58b"/><stop offset=".48" stop-color="#71685e"/><stop offset="1" stop-color="#343638"/></linearGradient>
- <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#ffe0a0"/><stop offset="1" stop-color="#a85e32"/></linearGradient>
- <filter id="blur"><feGaussianBlur stdDeviation="32"/></filter>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101b32"/><stop offset=".58" stop-color="#8b4b3c"/><stop offset="1" stop-color="#f2a65a"/></linearGradient>
+ <linearGradient id="door" x2="1" y2="1"><stop stop-color="#c78a52"/><stop offset="1" stop-color="#49352f"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ffe4a0" stop-opacity=".95"/><stop offset="1" stop-color="#ffb45d" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
 </defs>
-<rect width="1200" height="620" fill="url(#bg)"/><ellipse cx="850" cy="210" rx="440" ry="380" fill="url(#glow)" filter="url(#blur)"/>
-<path d="M0 0h1200v620H0z" fill="#05090d" opacity=".18"/>
-<g opacity=".18" stroke="#d8b28a"><path d="M650 0L850 620M760 0L960 620M880 0L1080 620"/></g>
-<!-- stone bust -->
-<path d="M95 620Q120 490 230 440Q300 410 385 438Q500 485 530 620Z" fill="#171c20"/>
-<path d="M165 620Q160 480 210 365Q220 205 330 105Q440 80 500 190Q535 260 500 360Q490 430 540 485Q520 550 470 620Z" fill="url(#stone)" stroke="#d2bda0" stroke-opacity=".22" stroke-width="5"/>
-<path d="M205 245Q230 85 365 82Q500 95 520 230Q455 170 380 175Q285 175 205 245Z" fill="#3c3b39"/>
-<path d="M155 255Q270 215 510 270L525 335Q335 300 180 355Z" fill="#292a2a" stroke="#b48a63" stroke-width="7"/>
-<path d="M180 327Q310 302 520 354" fill="none" stroke="#d7a56f" stroke-width="5" opacity=".8"/>
-<path d="M305 370Q345 390 385 373M395 405Q430 425 457 405" fill="none" stroke="#25282a" stroke-width="9" stroke-linecap="round"/>
-<path d="M355 205L315 305L350 385L300 465L340 540" fill="none" stroke="url(#gold)" stroke-width="5"/>
-<path d="M455 175L420 250L470 310" fill="none" stroke="url(#gold)" stroke-width="4"/>
-<!-- flying bird -->
-<g transform="translate(700 265)" fill="#d9a36b" stroke="#f4cf97" stroke-width="4" stroke-linejoin="round">
- <path d="M-65 18Q-120 -68 -180 -105Q-158 -30 -104 30Q-153 8 -190 35Q-118 76 -45 54Q5 90 60 48L115 15L65 7Q28 -40 -5 -32Q-35 -28 -65 18Z"/>
- <path d="M-62 7Q-50 -80 -4 -122Q8 -62 -7 -23M-90 25Q-112 -8 -145 -30" fill="none"/>
- <circle cx="40" cy="3" r="5" fill="#201a17" stroke="none"/>
-</g>
-<!-- open cage -->
-<g transform="translate(900 55)" fill="none" stroke="url(#gold)" stroke-width="9">
- <path d="M65 65Q65 0 155 0Q245 0 245 65V455H65Z" />
- <path d="M65 110H245M65 455H245M95 65V455M135 40V455M175 40V455M215 65V455" stroke-width="6"/>
- <path d="M65 130L-25 210L65 290" stroke-width="8"/>
- <path d="M155 0V-18M110 455V490M200 455V490" stroke-width="8"/>
-</g>
-<g fill="#eac18b" opacity=".55"><circle cx="760" cy="120" r="4"/><circle cx="825" cy="400" r="3"/><circle cx="640" cy="500" r="5"/><circle cx="575" cy="170" r="3"/><circle cx="1070" cy="510" r="4"/></g>
-<path d="M0 590Q250 560 480 595T920 590T1200 580V620H0Z" fill="#080d10" opacity=".5"/>
+<rect width="1200" height="620" fill="url(#sky)"/>
+<circle cx="875" cy="285" r="190" fill="url(#glow)" filter="url(#blur)"/>
+<circle cx="875" cy="285" r="54" fill="#ffd88b"/>
+<path d="M0 410 Q190 310 350 390 T690 375 T1200 350 V620 H0Z" fill="#293344"/>
+<path d="M0 485 Q240 395 420 465 T800 430 T1200 450 V620 H0Z" fill="#172332"/>
+<path d="M0 545 Q280 470 520 525 T950 500 T1200 515 V620 H0Z" fill="#101923"/>
+<path d="M180 620 L180 160 Q180 105 238 105 H480 Q538 105 538 160 V620Z" fill="#352b2a" stroke="#d2a16c" stroke-width="12"/>
+<path d="M225 620 V170 Q225 150 250 150 H468 Q493 150 493 170 V620Z" fill="url(#door)" stroke="#e1b47b" stroke-width="5"/>
+<path d="M268 620 V190 H455 V620Z" fill="#f7b96c" opacity=".16"/>
+<path d="M490 620 V170 Q490 150 514 150 H570 Q594 150 594 170 V620Z" fill="#211f25" stroke="#9a704d" stroke-width="8"/>
+<path d="M520 620 V180 H566 V620Z" fill="#ffd88b" opacity=".85"/>
+<circle cx="464" cy="370" r="9" fill="#f7d18e"/>
+<path d="M620 620 Q700 510 780 470 Q850 430 910 430" fill="none" stroke="#d79b5d" stroke-width="13" opacity=".8"/>
+<path d="M620 620 Q730 520 815 500" fill="none" stroke="#f8d49a" stroke-width="3" opacity=".7"/>
+<g fill="#0c1723"><path d="M80 620 Q95 525 145 515 Q195 520 205 620Z"/><circle cx="148" cy="485" r="30"/><path d="M125 520 L100 610 H190 L170 520Z"/></g>
+<path d="M145 535 Q210 485 250 520" fill="none" stroke="#b56c4c" stroke-width="10" stroke-linecap="round"/>
+<g fill="#101923"><path d="M80 540 Q45 515 35 540 Q40 570 90 565Z"/><circle cx="55" cy="520" r="18"/></g>
+<g fill="#f0b66f" opacity=".7"><circle cx="680" cy="410" r="4"/><circle cx="740" cy="385" r="3"/><circle cx="1000" cy="430" r="4"/><circle cx="1080" cy="390" r="3"/></g>
 </svg>
