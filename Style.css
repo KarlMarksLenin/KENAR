@@ -306,3 +306,16 @@ a:focus-visible {
     font-size: 13px;
   }
 }
+
+
+/* Иллюстрация к каждому дню СТАДНИКА */
+.day-illustration {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1200 / 620;
+  object-fit: cover;
+  margin: 18px 0 26px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #171e24;
+}
