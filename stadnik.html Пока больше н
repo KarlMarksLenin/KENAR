@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171923">
+  <title>СТАДНИК — 365 дней вне стада</title>
+  <link rel="stylesheet" href="Style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow">KENAR · 365 дней вне стада</p>
+    <h1>СТАДНИК</h1>
+    <section class="day-card" aria-live="polite">
+      <p class="day-number" id="day-number">ДЕНЬ</p>
+      <h2 id="day-title">Загрузка дня…</h2>
+      <p id="day-thought"></p>
+      <h3>Вопрос себе</h3>
+      <p id="day-question"></p>
+      <h3>Маленькое действие</h3>
+      <p id="day-action"></p>
+    </section>
+    <nav class="nav">
+      <button id="prev" type="button">← Вчера</button>
+      <button id="today" type="button">Сегодня</button>
+      <button id="next" type="button">Завтра →</button>
+    </nav>
+    <p class="footnote">Каждый день — повод думать самостоятельно.</p>
+    <a class="back" href="index.html">На главную KENAR</a>
+  </main>
+</body>
+</html>
