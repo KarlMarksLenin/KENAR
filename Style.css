@@ -220,3 +220,89 @@ a:focus-visible {
   }
 }
 
+
+
+/* Совместимость с разметкой stadnik.html */
+.nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.nav button {
+  min-height: 48px;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nav button:hover {
+  border-color: var(--accent);
+  background: var(--panel-soft);
+}
+
+.nav button:focus-visible,
+.back:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+#day-thought {
+  margin: 22px 0 28px;
+  color: #d7dce2;
+  font-size: clamp(17px, 4vw, 20px);
+  line-height: 1.65;
+}
+
+.day-card h3 {
+  margin: 24px 0 8px;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+#day-action {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.footnote {
+  margin: 28px 0 14px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.back:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 420px) {
+  .nav {
+    gap: 7px;
+  }
+
+  .nav button {
+    padding: 0 5px;
+    font-size: 13px;
+  }
+}
