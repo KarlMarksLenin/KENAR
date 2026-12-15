@@ -1,1 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#26343d"/><stop offset="1" stop-color="#11171d"/></linearGradient><linearGradient id="path" x2="0" y2="1"><stop stop-color="#d69a72"/><stop offset="1" stop-color="#624c40"/></linearGradient></defs><rect width="1200" height="620" fill="url(#sky)"/><circle cx="870" cy="135" r="66" fill="#d89a72" opacity=".7"/><path d="M0 360l190-155 135 118 155-180 170 170 145-133 190 155 115-75v360H0z" fill="#29343a"/><path d="M0 430l240-95 170 95 160-80 170 88 180-98 280 90v190H0z" fill="#172128"/><path d="M490 620c40-110 54-150 65-208 10-53 4-93-24-135 76 16 117 54 120 110 4 68-40 139-76 233z" fill="url(#path)"/><path d="M540 620c-120-105-195-174-254-220-53-42-103-64-171-67 65-38 139-39 205-2 82 45 150 122 220 202z" fill="#6d5749"/><path d="M590 620c91-113 153-185 222-242 53-44 105-65 174-65-62-40-140-40-207-1-77 45-151 127-226 211z" fill="#8d6c55"/><path d="M580 620l25-215" stroke="#f0c29a" stroke-width="5" opacity=".6"/><path d="M0 570h1200" stroke="#d99a72" stroke-width="3" opacity=".35"/><g fill="#0e151a"><path d="M80 420l25-100 25 100zm60 25l23-90 23 90zm890-20l28-110 28 110zm65 30l22-85 22 85z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-label="Путник с собакой выбирает дорогу в горах">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#14243b"/><stop offset=".55" stop-color="#8a5b55"/><stop offset="1" stop-color="#f3b56e"/></linearGradient>
+ <linearGradient id="mount" x2="0" y2="1"><stop stop-color="#59677a"/><stop offset="1" stop-color="#1c2c3b"/></linearGradient>
+ <linearGradient id="path" x2="0" y2="1"><stop stop-color="#e9bd7b"/><stop offset="1" stop-color="#80513e"/></linearGradient>
+</defs>
+<rect width="1200" height="620" fill="url(#sky)"/>
+<circle cx="875" cy="205" r="62" fill="#ffe0a0"/>
+<path d="M0 410 L190 180 L330 345 L510 115 L700 360 L870 160 L1080 365 L1200 260 V620 H0Z" fill="url(#mount)"/>
+<path d="M110 285 L190 180 L260 270 L215 250 L190 220 L165 258Z M405 240 L510 115 L610 270 L550 235 L510 160 L470 230Z M790 260 L870 160 L960 270 L900 240 L870 195 L835 245Z" fill="#d9d9d0" opacity=".82"/>
+<path d="M0 470 Q220 380 400 455 T800 425 T1200 430 V620 H0Z" fill="#273a43"/>
+<path d="M1200 620 Q990 500 850 465 Q700 430 600 470 Q500 520 380 620Z" fill="url(#path)"/>
+<path d="M1120 620 Q980 525 850 500 Q700 470 610 505 Q520 550 455 620" fill="none" stroke="#f5d49b" stroke-width="8" opacity=".8"/>
+<path d="M0 535 Q160 480 280 520 T500 520" fill="none" stroke="#6d8a79" stroke-width="18" opacity=".6"/>
+<g transform="translate(700 365)">
+ <path d="M-40 150 L-28 55 Q0 25 34 55 L55 150Z" fill="#784638"/>
+ <circle cx="5" cy="25" r="28" fill="#c48d6d"/>
+ <path d="M-23 20 Q-10 -20 24 -5 Q43 0 34 28 Q15 10 -23 20Z" fill="#3b2d2b"/>
+ <path d="M-25 70 L-68 120 M32 72 L70 115" stroke="#c48d6d" stroke-width="13" stroke-linecap="round"/>
+ <path d="M-25 145 L-40 205 M32 145 L45 205" stroke="#1b2934" stroke-width="17" stroke-linecap="round"/>
+ <path d="M-38 65 Q-85 30 -92 85 L-70 150 L-22 135Z" fill="#bd754b"/>
+ <path d="M-75 85 Q-100 72 -106 95" stroke="#e0ad76" stroke-width="6" fill="none"/>
+</g>
+<g transform="translate(810 490)">
+ <ellipse cx="0" cy="25" rx="38" ry="23" fill="#eee4d2"/>
+ <circle cx="32" cy="8" r="18" fill="#eee4d2"/>
+ <path d="M18 -3 Q35 -22 48 -2 L42 12Z" fill="#8d5238"/>
+ <path d="M-25 12 Q-55 -5 -53 18" fill="none" stroke="#eee4d2" stroke-width="9" stroke-linecap="round"/>
+ <path d="M-20 42 L-24 60 M20 42 L24 60" stroke="#eee4d2" stroke-width="8" stroke-linecap="round"/>
+</g>
+<path d="M920 520 Q1000 470 1080 500" fill="none" stroke="#f8d99f" stroke-width="4" opacity=".6"/>
+<g fill="#f5c77d"><circle cx="300" cy="390" r="4"/><circle cx="350" cy="410" r="3"/><circle cx="1020" cy="355" r="4"/></g>
+</svg>
