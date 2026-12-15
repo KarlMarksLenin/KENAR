@@ -1,19 +1,171 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171923">
-  <title>KENAR — вне стада</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KENAR — Стадник</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #171512;
+  color: #eee5d7;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+main {
+  min-height: 100vh;
+  padding: 65px 7%;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse at 85% 30%,
+      #624426 0%,
+      transparent 42%
+    ),
+    linear-gradient(110deg, #171512 55%, #302319);
+}
+
+.content {
+  max-width: 760px;
+  position: relative;
+  z-index: 2;
+}
+
+.intro {
+  font-size: 28px;
+  margin-bottom: 65px;
+}
+
+.line {
+  width: 120px;
+  height: 5px;
+  background: #a52b20;
+  margin-bottom: 38px;
+}
+
+h1 {
+  font-size: clamp(65px, 12vw, 130px);
+  color: #d99b4d;
+  margin: 0;
+  line-height: 1;
+  letter-spacing: -5px;
+}
+
+.subtitle {
+  font-size: clamp(27px, 4vw, 43px);
+  font-style: italic;
+  margin-top: 25px;
+}
+
+.divider {
+  width: 75px;
+  height: 2px;
+  background: #b7a58d;
+  margin: 42px 0 30px;
+}
+
+.manifesto {
+  font-size: clamp(23px, 3.2vw, 34px);
+  line-height: 1.4;
+}
+
+.enter {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 17px 32px;
+  border: 2px solid #d34b35;
+  border-radius: 50px;
+  background: #851d15;
+  color: #fff0df;
+  text-decoration: none;
+  font-size: 25px;
+  transition: .25s;
+}
+
+.enter:hover {
+  background: #b12c20;
+  transform: translateY(-3px);
+}
+
+.signature {
+  margin-top: 65px;
+  color: #9c8b76;
+  font: 12px Arial, sans-serif;
+  letter-spacing: 4px;
+}
+
+@media(max-width:600px) {
+  main {
+    padding: 45px 23px;
+    background:
+      radial-gradient(
+        ellipse at 90% 80%,
+        #67452a,
+        transparent 48%
+      ),
+      #171512;
+  }
+
+  .intro {
+    font-size: 22px;
+    margin-bottom: 50px;
+  }
+
+  h1 {
+    letter-spacing: -3px;
+  }
+
+  .enter {
+    display: block;
+    text-align: center;
+    font-size: 21px;
+  }
+}
+</style>
 </head>
+
 <body>
-  <main class="wrap">
-    <p class="eyebrow">KENAR представляет</p>
+
+<main>
+  <div class="content">
+
+    <div class="intro">
+      KENAR представляет
+    </div>
+
+    <div class="line"></div>
+
     <h1>СТАДНИК</h1>
-    <p class="lead">365 дней вне стада</p>
-    <p class="intro">Не спрашивай, какой сегодня день. Спроси, чей он.</p>
-    <a class="button" href="stadnik.html">Войти в Стадник</a>
-  </main>
+
+    <div class="subtitle">
+      365 дней вне стада
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="manifesto">
+      Не спрашивай, какой сегодня день.<br>
+      Спроси, чей он.
+    </div>
+
+    <a class="enter" href="stadnik.html">
+      Войти в Стадник →
+    </a>
+
+    <div class="signature">
+      KENAR · СВОЯ ТЕРРИТОРИЯ
+    </div>
+
+  </div>
+</main>
+
 </body>
 </html>
+
