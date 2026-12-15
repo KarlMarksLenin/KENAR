@@ -1,33 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-label="Путник с собакой выбирает дорогу в горах">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">День личного маршрута</title><desc id="d">Путник с собакой стоит на горной тропе перед развилкой, выбирая собственное направление на рассвете.</desc>
 <defs>
- <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#14243b"/><stop offset=".55" stop-color="#8a5b55"/><stop offset="1" stop-color="#f3b56e"/></linearGradient>
- <linearGradient id="mount" x2="0" y2="1"><stop stop-color="#59677a"/><stop offset="1" stop-color="#1c2c3b"/></linearGradient>
- <linearGradient id="path" x2="0" y2="1"><stop stop-color="#e9bd7b"/><stop offset="1" stop-color="#80513e"/></linearGradient>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#172b45"/><stop offset=".5" stop-color="#9b6570"/><stop offset="1" stop-color="#f2bd7b"/></linearGradient>
+ <linearGradient id="mountain" x2="0" y2="1"><stop stop-color="#788292"/><stop offset="1" stop-color="#283848"/></linearGradient>
+ <linearGradient id="trail" x2="0" y2="1"><stop stop-color="#f2c98c"/><stop offset="1" stop-color="#805341"/></linearGradient>
+ <radialGradient id="sun"><stop stop-color="#fff0c0" stop-opacity=".9"/><stop offset="1" stop-color="#ffc77f" stop-opacity="0"/></radialGradient>
+ <filter id="mist"><feGaussianBlur stdDeviation="25"/></filter>
 </defs>
-<rect width="1200" height="620" fill="url(#sky)"/>
-<circle cx="875" cy="205" r="62" fill="#ffe0a0"/>
-<path d="M0 410 L190 180 L330 345 L510 115 L700 360 L870 160 L1080 365 L1200 260 V620 H0Z" fill="url(#mount)"/>
-<path d="M110 285 L190 180 L260 270 L215 250 L190 220 L165 258Z M405 240 L510 115 L610 270 L550 235 L510 160 L470 230Z M790 260 L870 160 L960 270 L900 240 L870 195 L835 245Z" fill="#d9d9d0" opacity=".82"/>
-<path d="M0 470 Q220 380 400 455 T800 425 T1200 430 V620 H0Z" fill="#273a43"/>
-<path d="M1200 620 Q990 500 850 465 Q700 430 600 470 Q500 520 380 620Z" fill="url(#path)"/>
-<path d="M1120 620 Q980 525 850 500 Q700 470 610 505 Q520 550 455 620" fill="none" stroke="#f5d49b" stroke-width="8" opacity=".8"/>
-<path d="M0 535 Q160 480 280 520 T500 520" fill="none" stroke="#6d8a79" stroke-width="18" opacity=".6"/>
-<g transform="translate(700 365)">
- <path d="M-40 150 L-28 55 Q0 25 34 55 L55 150Z" fill="#784638"/>
- <circle cx="5" cy="25" r="28" fill="#c48d6d"/>
- <path d="M-23 20 Q-10 -20 24 -5 Q43 0 34 28 Q15 10 -23 20Z" fill="#3b2d2b"/>
- <path d="M-25 70 L-68 120 M32 72 L70 115" stroke="#c48d6d" stroke-width="13" stroke-linecap="round"/>
- <path d="M-25 145 L-40 205 M32 145 L45 205" stroke="#1b2934" stroke-width="17" stroke-linecap="round"/>
- <path d="M-38 65 Q-85 30 -92 85 L-70 150 L-22 135Z" fill="#bd754b"/>
- <path d="M-75 85 Q-100 72 -106 95" stroke="#e0ad76" stroke-width="6" fill="none"/>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<circle cx="880" cy="230" r="230" fill="url(#sun)" filter="url(#mist)"/>
+<circle cx="880" cy="230" r="64" fill="#ffe2a8"/>
+<!-- layered mountain range -->
+<path d="M0 470 145 290 260 390 445 145 620 390 790 190 960 400 1080 260 1200 380V760H0Z" fill="#435368"/>
+<path d="m70 390 75-100 76 104-55-29-22-40-25 38Z M335 290 445 145 570 320l-84-58-41-72-40 68Z M700 325 790 190 900 340l-76-49-33-61-31 58Z M1000 360l80-100 83 112-65-41-19-36-25 40Z" fill="#e3e1d9" opacity=".88"/>
+<path d="M0 500q190-100 360-30t330-12 510-8v310H0Z" fill="#30434a"/>
+<path d="M0 585q210-100 400-35t360-40 440-10v260H0Z" fill="#1d303a"/>
+<!-- distant valley lights -->
+<g fill="#f4c889" opacity=".65"><circle cx="180" cy="500" r="4"/><circle cx="230" cy="480" r="3"/><circle cx="330" cy="520" r="4"/><circle cx="970" cy="480" r="3"/><circle cx="1040" cy="500" r="4"/></g>
+<!-- winding trail and fork -->
+<path d="M640 760q-65-95-10-185 42-70 10-130-40-75 55-145 85-65 175-85" fill="none" stroke="#493b39" stroke-width="180" stroke-linecap="round"/>
+<path d="M640 760q-65-95-10-185 42-70 10-130-40-75 55-145 85-65 175-85" fill="none" stroke="url(#trail)" stroke-width="150" stroke-linecap="round"/>
+<path d="M640 760q-65-95-10-185 42-70 10-130-40-75 55-145" fill="none" stroke="#f8dca8" stroke-width="3" stroke-dasharray="10 18" opacity=".65"/>
+<path d="M640 570q-110-90-215-85-85 3-145-60" fill="none" stroke="#6c4c42" stroke-width="92" stroke-linecap="round"/>
+<path d="M640 570q-110-90-215-85-85 3-145-60" fill="none" stroke="#d9a978" stroke-width="78" stroke-linecap="round"/>
+<!-- scrub and grasses -->
+<g fill="#172a32"><path d="M0 760q40-150 110-175 30 90 20 175Z"/><path d="M1000 760q15-130 85-170 50 75 50 170Z"/><path d="M1080 760q30-110 90-130 30 75 30 130Z"/></g>
+<g stroke="#8ba08a" stroke-width="5" stroke-linecap="round"><path d="M75 760q-20-65-55-90m80 90q0-80 30-120m-70 120q-10-55-42-65M1060 760q-5-65 30-100m-5 100q25-70 70-90"/></g>
+<!-- traveler with backpack -->
+<ellipse cx="770" cy="650" rx="100" ry="24" fill="#101923" opacity=".5"/>
+<path d="M728 760 735 575q38-45 82 0l35 185Z" fill="#a85e48"/>
+<path d="M745 592q31-30 63 0l23 105h-104Z" fill="#c47755"/>
+<circle cx="776" cy="536" r="34" fill="#c78f70"/>
+<path d="M744 530q3-54 43-55 43 5 39 55-21-21-43-18-23 3-39 18Z" fill="#2c292d"/>
+<path d="M733 590 690 665m122-75 45 65" stroke="#c78f70" stroke-width="17" stroke-linecap="round"/>
+<path d="m750 748-12 12m71-12 15 12" stroke="#172431" stroke-width="18" stroke-linecap="round"/>
+<path d="M713 590q-45-35-61 15l10 83 61-12Z" fill="#6d493c" stroke="#c78f70" stroke-width="5"/>
+<path d="M663 602q-20-18-35-4" stroke="#d9aa79" stroke-width="7" fill="none" stroke-linecap="round"/>
+<!-- small dog companion -->
+<g transform="translate(900 660)">
+ <ellipse cx="0" cy="22" rx="48" ry="27" fill="#e6d9c5"/>
+ <path d="M24 8q18-37 42-14l-3 37-31 8Z" fill="#eee4d4"/>
+ <path d="M45 0q20-25 32-4l-8 23-21 3Z" fill="#986247"/>
+ <path d="M55 10q-2-16 12-18" stroke="#f2e8d8" stroke-width="10" stroke-linecap="round"/>
+ <circle cx="61" cy="13" r="3" fill="#28252a"/>
+ <path d="M-30 35-34 65m45-30 7 30" stroke="#e6d9c5" stroke-width="11" stroke-linecap="round"/>
+ <path d="M-42 10q-24-24-30 1" stroke="#e6d9c5" stroke-width="10" fill="none" stroke-linecap="round"/>
 </g>
-<g transform="translate(810 490)">
- <ellipse cx="0" cy="25" rx="38" ry="23" fill="#eee4d2"/>
- <circle cx="32" cy="8" r="18" fill="#eee4d2"/>
- <path d="M18 -3 Q35 -22 48 -2 L42 12Z" fill="#8d5238"/>
- <path d="M-25 12 Q-55 -5 -53 18" fill="none" stroke="#eee4d2" stroke-width="9" stroke-linecap="round"/>
- <path d="M-20 42 L-24 60 M20 42 L24 60" stroke="#eee4d2" stroke-width="8" stroke-linecap="round"/>
-</g>
-<path d="M920 520 Q1000 470 1080 500" fill="none" stroke="#f8d99f" stroke-width="4" opacity=".6"/>
-<g fill="#f5c77d"><circle cx="300" cy="390" r="4"/><circle cx="350" cy="410" r="3"/><circle cx="1020" cy="355" r="4"/></g>
+<!-- sunrise rim -->
+<path d="M0 746h1200" stroke="#f4d09b" stroke-opacity=".28" stroke-width="2"/>
 </svg>
