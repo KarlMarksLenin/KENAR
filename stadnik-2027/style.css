@@ -53,6 +53,8 @@
 /* Compact date picker on phones: calendar appears only on request. */
 .calendar-toggle{display:none}
 @media(max-width:800px){
+  .art-wrap{display:block!important;visibility:visible!important;min-height:110px}
+  .art-wrap img{display:block!important;width:100%;height:auto;min-height:110px;aspect-ratio:2.35;object-fit:cover}
   .calendar-toggle{display:block}
   .day-controls{grid-template-columns:1.05fr 1fr 1fr 1fr}
   .calendar-panel{display:none!important}
