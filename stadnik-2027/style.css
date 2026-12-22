@@ -69,3 +69,16 @@
   .day-controls{grid-template-columns:1.05fr 1fr 1fr 1fr}
   .day-controls button{font-size:10px}
 }
+
+
+/* Ежедневное напоминание через календарь устройства */
+.reminder-wrap{position:relative}
+#reminder-toggle,.reminder-panel button{border:1px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:8px;cursor:pointer;font:700 10px system-ui,sans-serif;letter-spacing:.04em;padding:9px 11px}
+#reminder-toggle:hover,.reminder-panel button:hover{border-color:var(--hot)}
+.reminder-panel{position:absolute;z-index:30;right:0;top:calc(100% + 10px);width:245px;padding:15px;background:#1a2029;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 35px #0009;display:grid;gap:10px;letter-spacing:0}
+.reminder-panel[hidden]{display:none}
+.reminder-panel label{font:11px system-ui,sans-serif;color:var(--muted)}
+.reminder-panel input{width:100%;padding:8px;background:#11151b;color:var(--ink);border:1px solid var(--line);border-radius:7px;font:14px system-ui,sans-serif}
+.reminder-panel button{background:var(--hot);color:#17191c;border:0;padding:10px}
+.reminder-panel p{margin:0;color:var(--muted);font:10px/1.45 system-ui,sans-serif}
+@media(max-width:800px){#reminder-toggle{font-size:9px;padding:6px 7px}.reminder-panel{right:-55px;top:calc(100% + 7px)}}
