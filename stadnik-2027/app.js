@@ -407,7 +407,7 @@ const firstDays=[
     "question": "По каким поступкам, а не словам, я оцениваю надёжность человека?",
     "action": "Вспомни несколько конкретных случаев и оцени последовательность поведения, а не один эпизод."
   }
-];;
+];
 const start=new Date(2027,0,1);let selected=0,shownMonth=0;const $=id=>document.getElementById(id);const pad=n=>String(n).padStart(3,"0");const monthStart=m=>new Date(2027,m,1);
 function normalizeText(s){return String(s||"").toLocaleLowerCase("ru").replace(/ё/g,"е").replace(/[^\p{L}\p{N}]+/gu," ").trim().replace(/\s+/g," ")}
 function checkDuplicates(){const seen=new Map(),issues=[];for(let i=0;i<firstDays.length;i++){const day=firstDays[i];for(const field of ["topic","title","thought","question","action"]){const value=normalizeText(day[field]);if(!value)issues.push({day:i+1,field,reason:"empty"});else{const key=value;if(seen.has(key))issues.push({field,days:[seen.get(key).day,i+1],reason:"exact duplicate",value:day[field]});else seen.set(key,{day:i+1,field})}}}const titles=new Map();for(let i=0;i<firstDays.length;i++){const key=normalizeText(firstDays[i].title);if(titles.has(key))issues.push({field:"title",days:[titles.get(key),i+1],reason:"duplicate title"});else titles.set(key,i+1)}if(issues.length)console.error("СТАДНИК: проверка повторов не пройдена",issues);else console.info("СТАДНИК: проверка пройдена — "+firstDays.length+" авторских дней, пустых полей и точных повторов нет");return issues}
