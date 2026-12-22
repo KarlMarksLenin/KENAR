@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#111820"/><stop offset=".58" stop-color="#34251d"/><stop offset="1" stop-color="#090d12"/></linearGradient>
+ <radialGradient id="sun"><stop stop-color="#ffe7a0"/><stop offset=".55" stop-color="#e99b45"/><stop offset="1" stop-color="#9d4529"/></radialGradient>
+ <linearGradient id="rock" x2="0" y2="1"><stop stop-color="#78604b"/><stop offset="1" stop-color="#17191c"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="76" fill="url(#bg)"/>
+<circle cx="260" cy="205" r="115" fill="url(#sun)" opacity=".95"/>
+<path d="M38 224 Q125 110 250 100 Q382 92 475 212" fill="none" stroke="#b53a2d" stroke-width="13" stroke-linecap="round"/>
+<path d="M0 302 L80 244 135 270 196 218 250 260 316 225 380 265 445 232 512 280 V512 H0Z" fill="url(#rock)"/>
+<path d="M30 304 Q70 280 90 255 Q104 243 115 256 L124 278 138 284 140 300 125 308 110 307 105 330 87 330 80 307 60 313Z" fill="#121619"/>
+<path d="M150 304 Q163 280 178 269 L191 276 196 297 210 302 210 313 190 315 184 338 167 338 162 315 148 316Z" fill="#101519"/>
+<path d="M225 301 Q240 268 254 259 L270 267 278 294 293 299 295 312 278 315 273 341 255 341 250 315 229 315Z" fill="#101519"/>
+<path d="M316 298 Q332 265 348 255 L364 265 369 290 383 297 381 311 363 315 358 340 339 340 335 315 315 314Z" fill="#101519"/>
+<path d="M401 300 Q397 280 408 265 Q416 253 428 260 L438 277 451 284 452 299 440 305 438 329 420 329 416 306Z" fill="#0c1217"/>
+<circle cx="421" cy="252" r="12" fill="#121619"/>
+<path d="M411 250 Q405 238 416 229 Q429 225 437 237 L433 250Z" fill="#121619"/>
+<path d="M405 252 Q395 243 388 251" fill="none" stroke="#e9b46b" stroke-width="3"/>
+<path d="M256 418 Q246 392 258 374 Q270 358 278 378 Q283 391 272 418" fill="none" stroke="#7ab46b" stroke-width="8" stroke-linecap="round"/>
+<path d="M264 390 Q235 373 231 388 Q238 404 264 399 M268 384 Q286 359 301 370 Q301 388 268 393" fill="#6caa68"/>
+<text x="256" y="445" text-anchor="middle" fill="#f3e7d2" font-family="Georgia,serif" font-size="43" font-weight="bold" letter-spacing="1">СТАДНИК</text>
+<path d="M115 458 Q256 477 397 458" fill="none" stroke="#b53a2d" stroke-width="5" stroke-linecap="round"/>
+<text x="256" y="493" text-anchor="middle" fill="#d9b98b" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">2027 · 365 ДНЕЙ ВНЕ СТАДА</text>
+</svg>
