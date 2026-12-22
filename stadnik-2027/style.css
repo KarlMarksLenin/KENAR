@@ -49,3 +49,23 @@
   .day-controls{padding-top:7px}
   .day-controls button{height:36px}
 }
+
+/* Compact date picker on phones: calendar appears only on request. */
+.calendar-toggle{display:none}
+@media(max-width:800px){
+  .calendar-toggle{display:block}
+  .day-controls{grid-template-columns:1.05fr 1fr 1fr 1fr}
+  .calendar-panel{display:none!important}
+  body.calendar-open{overflow:hidden}
+  body.calendar-open .calendar-panel{
+    display:block!important;position:fixed;z-index:20;inset:54px 10px 10px;
+    overflow:auto;max-width:600px;margin:0 auto;padding:18px;
+    background:#1a2029;border:1px solid var(--line);box-shadow:0 12px 50px #000b
+  }
+  body.calendar-open .calendar-hint:after{content:" Нажми на число — календарь закроется.";color:var(--hot)}
+  body.calendar-open .calendar-toggle{border-color:var(--hot)}
+}
+@media(max-width:420px){
+  .day-controls{grid-template-columns:1.05fr 1fr 1fr 1fr}
+  .day-controls button{font-size:10px}
+}
