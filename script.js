@@ -1,21 +1,18 @@
 const entries = [
   {
     title: "День непослушного вопроса",
-    image: "images/day-01-question.svg?v=20261215-3",
     thought: "Не всякое правило заслуживает послушания. Иногда первый шаг к свободе — спросить, зачем оно существует.",
     question: "Какое правило я соблюдаю, хотя давно не понимаю его смысла?",
     action: "Выбери одно привычное правило и спокойно выясни, кому и зачем оно нужно."
   },
   {
     title: "День чужого мнения",
-    image: "images/day-02-opinion.svg?v=20261215-3",
     thought: "Чужое мнение может быть полезным советом, но не обязано становиться твоим решением.",
     question: "Чьё одобрение слишком часто управляет моими поступками?",
     action: "Сегодня прими одно небольшое решение без поиска чужого одобрения."
   },
   {
     title: "День личного маршрута",
-    image: "images/day-03-route.svg?v=20261215-3",
     thought: "Общий маршрут удобен не всем. У тебя есть право выбрать направление самому.",
     question: "Куда бы я направился, если бы не боялся выглядеть странно?",
     action: "Сделай один небольшой шаг в сторону собственного интереса."
@@ -36,21 +33,21 @@ function render() {
 
   document.getElementById("day-number").textContent = `ДЕНЬ ${day} / 365`;
   document.getElementById("day-title").textContent = entry.title;
-  const illustration = document.getElementById("day-illustration");
-  illustration.src = entry.image;
-  illustration.alt = `Иллюстрация: ${entry.title.toLowerCase()}`;
   document.getElementById("day-thought").textContent = entry.thought;
   document.getElementById("day-question").textContent = entry.question;
   document.getElementById("day-action").textContent = entry.action;
+
+  document.getElementById("prev").disabled = day <= 1;
+  document.getElementById("next").disabled = day >= 365;
 }
 
 document.getElementById("prev").addEventListener("click", () => {
-  offset--;
+  if (dayOfYear + offset > 1) offset--;
   render();
 });
 
 document.getElementById("next").addEventListener("click", () => {
-  offset++;
+  if (dayOfYear + offset < 365) offset++;
   render();
 });
 
