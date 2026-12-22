@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "СТАДНИК 2027",
+  "short_name": "СТАДНИК",
+  "description": "365 дней вне стада. Каждый день — повод думать самостоятельно.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#11151b",
+  "theme_color": "#11151b",
+  "icons": [
+    {
+      "src": "../assets/branding/ru/stadnik-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
