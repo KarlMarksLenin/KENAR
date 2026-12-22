@@ -2,33 +2,54 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171923">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101318">
+  <meta name="description" content="СТАДНИК — 365 дней самостоятельной мысли.">
   <title>СТАДНИК — 365 дней вне стада</title>
   <link rel="stylesheet" href="Style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <main class="wrap">
-    <p class="eyebrow">KENAR · 365 дней вне стада</p>
-    <h1>СТАДНИК</h1>
-    <section class="day-card" aria-live="polite">
-      <p class="day-number" id="day-number">ДЕНЬ</p>
-      <img class="day-illustration" id="day-illustration" src="images/day-01-question.svg" alt="Иллюстрация дня">
-      <h2 id="day-title">Загрузка дня…</h2>
-      <p id="day-thought"></p>
-      <h3>Вопрос себе</h3>
-      <p id="day-question"></p>
-      <h3>Маленькое действие</h3>
-      <p id="day-action"></p>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="KENAR — главная">KENAR</a>
+      <span class="header-note">365 дней вне стада</span>
+    </header>
+
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">ПРОСТРАНСТВО САМОСТОЯТЕЛЬНОЙ МЫСЛИ</p>
+      <h1 id="page-title">СТАДНИК</h1>
+      <p class="intro">Один день — одна мысль. Не готовый ответ, а повод остановиться и подумать самому.</p>
     </section>
-    <nav class="nav">
+
+    <section class="day-card" aria-live="polite" aria-atomic="true">
+      <div class="day-topline">
+        <p class="day-label">МЫСЛЬ ДНЯ</p>
+        <p class="day-number" id="day-number">ДЕНЬ / 365</p>
+      </div>
+      <div class="card-rule"></div>
+      <h2 id="day-title">Загрузка дня…</h2>
+      <p class="thought" id="day-thought"></p>
+      <section class="question-box" aria-labelledby="question-heading">
+        <p class="question-label" id="question-heading">ВОПРОС СЕБЕ</p>
+        <p id="day-question"></p>
+      </section>
+      <section class="action-box" aria-labelledby="action-heading">
+        <p class="question-label" id="action-heading">МАЛЕНЬКОЕ ДЕЙСТВИЕ</p>
+        <p class="action" id="day-action"></p>
+      </section>
+    </section>
+
+    <nav class="day-nav" aria-label="Навигация по дням">
       <button id="prev" type="button">← Вчера</button>
       <button id="today" type="button">Сегодня</button>
       <button id="next" type="button">Завтра →</button>
     </nav>
-    <p class="footnote">Каждый день — повод думать самостоятельно.</p>
-    <a class="back" href="index.html">На главную KENAR</a>
+
+    <footer class="footer">
+      <p>Каждый день — повод думать самостоятельно.</p>
+      <a href="index.html">На главную KENAR</a>
+    </footer>
   </main>
 </body>
 </html>
