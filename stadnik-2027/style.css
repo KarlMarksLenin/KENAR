@@ -363,3 +363,20 @@ footer{display:none}
  .day-controls{gap:5px}
  .day-controls button{height:46px;font-size:10px}
 }
+
+
+/* Compact first-day artwork cards for narrow phone screens */
+@media(max-width:390px){
+ .day-panel.has-day-art .art-wrap img{height:118px}
+ .day-panel.has-day-art .day-meta{padding:5px 12px;font-size:9px}
+ .day-panel.has-day-art .theme-label{margin:9px 12px 4px;font-size:10px}
+ .day-panel.has-day-art h2{margin:0 12px;font-size:clamp(25px,8vw,28px);line-height:.98}
+ .day-panel.has-day-art .thought{margin:7px 12px 9px;font-size:14px;line-height:1.16}
+ .day-panel.has-day-art .reflection{margin:0 10px;padding:8px 12px 8px 14px;border-left-width:4px;border-radius:12px}
+ .day-panel.has-day-art .reflection span,.day-panel.has-day-art .action span{font-size:10px}
+ .day-panel.has-day-art .reflection p{font-size:14px;line-height:1.15}
+ .day-panel.has-day-art .action{margin:10px 12px 0}
+ .day-panel.has-day-art .action p{font-size:14px;line-height:1.16}
+ .day-panel.has-day-art .day-controls{margin:14px 8px 0;gap:4px}
+ .day-panel.has-day-art .day-controls button{height:38px;font-size:9px;padding:0 2px}
+}
