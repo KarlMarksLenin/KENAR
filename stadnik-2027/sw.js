@@ -1,9 +1,8 @@
-const CACHE_NAME = "stadnik-2027-v25";
+const CACHE_NAME = "stadnik-2027-v26-day-art1";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./calendar.html",
-  "./stadnik-cover-2027(1).jpg",
   "./style.css",
   "./app.js",
   "./manifest.webmanifest",
