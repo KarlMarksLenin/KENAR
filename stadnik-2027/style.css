@@ -185,3 +185,27 @@
   .action p{font-size:12px;line-height:1.22}
   .day-controls button{height:34px}
 }
+
+
+/* VERIFIED FIX: reclaim the phone viewport for the actual daily content. */
+@media(max-width:800px){
+  .hero-illustration{display:none!important}
+  .hero{padding:7px 2px 7px!important}
+  .day-panel{justify-content:flex-start!important;overflow-y:auto!important;overscroll-behavior:contain}
+  .art-wrap{flex:0 0 170px!important;height:170px!important;min-height:170px!important;margin:0 0 10px!important}
+  .art-wrap img{height:100%!important;width:100%!important;min-height:0!important;aspect-ratio:auto!important;object-fit:cover!important}
+  .day-panel h2{font-size:clamp(26px,6.2vw,34px)!important;line-height:1.04!important}
+  .thought{font-size:clamp(15px,3.8vw,18px)!important;line-height:1.3!important;margin:8px 0 10px!important}
+  .reflection{padding:10px 12px!important}
+  .reflection p{font-size:clamp(14px,3.5vw,17px)!important;line-height:1.28!important}
+  .action{margin:9px 0 0!important}
+  .action p{font-size:clamp(13px,3.2vw,15px)!important;line-height:1.28!important}
+  .day-controls{margin-top:12px!important;padding-top:8px!important}
+}
+@media(max-height:760px) and (max-width:800px){
+  .art-wrap{flex-basis:125px!important;height:125px!important;min-height:125px!important}
+  .day-panel h2{font-size:clamp(23px,5.7vw,30px)!important}
+  .thought{font-size:14px!important;line-height:1.24!important}
+  .reflection p{font-size:13px!important}
+  .action p{font-size:12px!important}
+}
