@@ -155,3 +155,33 @@
   .day-controls{padding-top:4px}
   .day-controls button{height:30px}
 }
+
+
+/* EDITORIAL DAY VIEW — large daily illustration and readable editorial typography. */
+@media(max-width:800px){
+  .day-panel{justify-content:flex-start;padding:10px 12px 10px}
+  .art-wrap{flex:0 0 clamp(150px,27svh,235px)!important;height:clamp(150px,27svh,235px);min-height:0;margin:0 0 10px;border-radius:10px}
+  .art-wrap img{height:100%;width:100%;object-fit:cover;object-position:center}
+  .art-wrap span{font-size:8px;left:11px;bottom:9px}
+  .day-meta{font-size:8px;letter-spacing:.07em}
+  .theme-label{font-size:9px;margin:8px 0 5px}
+  .day-panel h2{font-size:clamp(25px,6.6vw,34px);line-height:1.04;letter-spacing:-.035em}
+  .thought{font-size:clamp(15px,4vw,18px);line-height:1.32;margin:9px 0 10px}
+  .reflection{padding:10px 12px}
+  .reflection span,.action span{font-size:9px}
+  .reflection p{font-size:clamp(14px,3.8vw,17px);line-height:1.28;margin-top:5px}
+  .action{margin:10px 0 0}
+  .action p{font-size:clamp(13px,3.5vw,15px);line-height:1.3;margin-top:5px}
+  .day-controls{padding-top:9px}
+  .day-controls button{height:38px;font-size:10px}
+}
+@media(max-height:760px) and (max-width:800px){
+  .art-wrap{flex-basis:clamp(118px,22svh,170px)!important;height:clamp(118px,22svh,170px)}
+  .day-panel h2{font-size:clamp(23px,6vw,30px)}
+  .thought{font-size:15px;line-height:1.25;margin:7px 0}
+  .reflection{padding:8px 10px}
+  .reflection p{font-size:14px}
+  .action{margin-top:7px}
+  .action p{font-size:12px;line-height:1.22}
+  .day-controls button{height:34px}
+}
