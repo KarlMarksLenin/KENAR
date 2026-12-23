@@ -1,4 +1,4 @@
-const CACHE_NAME = "stadnik-2027-v13";
+const CACHE_NAME = "stadnik-2027-v14";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -9,7 +9,6 @@ const APP_SHELL = [
   "./manifest.webmanifest",
   "./app-icon.svg",
   "./art/01.svg",
-  "./art/day-001.svg",
   "./art/day-003.svg",
   "../assets/branding/ru/stadnik-icon.svg"
 ];
