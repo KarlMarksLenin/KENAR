@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Уверенность и проверка</title><desc id="desc">Человек внимательно проверяет компас и карту перед тем, как выбрать направление.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#293440"/><stop offset="1" stop-color="#bd7956"/></linearGradient><linearGradient id="ground" x2="0" y2="1"><stop stop-color="#8d6854"/><stop offset="1" stop-color="#252d35"/></linearGradient><radialGradient id="light"><stop stop-color="#f8d7a2" stop-opacity=".8"/><stop offset="1" stop-color="#f8d7a2" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="520" fill="url(#sky)"/><circle cx="850" cy="170" r="260" fill="url(#light)"/>
+<path d="M0 340 190 245 340 320 520 210 700 315 900 230 1200 340V520H0Z" fill="#35414b"/><path d="M0 390 260 315 440 365 700 290 920 360 1200 300V520H0Z" fill="url(#ground)"/>
+<path d="M60 440Q300 330 520 410T1080 390" fill="none" stroke="#e8c39a" stroke-width="4" opacity=".65"/>
+<!-- scattered stones: assumptions that need testing -->
+<g fill="#c59a75" opacity=".8"><path d="m140 390 45-30 36 28-28 25z"/><path d="m260 425 35-24 31 22-18 20z"/><path d="m1010 405 44-28 38 28-25 22z"/></g>
+<!-- person examining a compass instead of trusting the crowd -->
+<path d="M425 520q20-145 105-195 60-36 130 0 78 47 95 195Z" fill="#202a34" stroke="#111820" stroke-width="8"/>
+<path d="M510 310q-22-70 10-120 30-45 82-45 62 0 83 52 18 47-8 105l-44 42h-78z" fill="#a96e50"/>
+<path d="M505 210q-2-75 72-92 65-10 99 53l-20 38-35-32-53 4-44 46z" fill="#d0ae8d"/>
+<path d="M620 330q74-20 126 36l76 70-35 42-112-67z" fill="#3c4650" stroke="#17202a" stroke-width="7"/>
+<!-- magnifying lens over the compass -->
+<circle cx="850" cy="410" r="66" fill="#d6b98f" fill-opacity=".16" stroke="#f1d3a6" stroke-width="10"/><circle cx="850" cy="410" r="44" fill="#d4b68a" fill-opacity=".3" stroke="#f5d8aa" stroke-width="3"/><path d="M850 378v64m-30-32h60m-50-22 40 44m0-44-40 44" stroke="#f5d8aa" stroke-width="3"/><path d="m900 458 65 62" stroke="#c28c65" stroke-width="18" stroke-linecap="round"/>
+<!-- distant silhouettes: certainty without evidence -->
+<g fill="#151d26" opacity=".78"><circle cx="95" cy="275" r="20"/><path d="M65 350v-42q0-30 30-30t30 30v42z"/><circle cx="165" cy="285" r="17"/><path d="M140 350v-35q0-26 25-26t25 26v35z"/><circle cx="225" cy="270" r="18"/><path d="M200 350v-45q0-26 25-26t25 26v45z"/></g>
+<path d="M290 285 355 245" stroke="#d7a078" stroke-width="4" stroke-linecap="round"/><circle cx="355" cy="245" r="7" fill="#f3c18d"/>
+</svg>
