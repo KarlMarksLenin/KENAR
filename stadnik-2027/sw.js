@@ -1,10 +1,10 @@
-const CACHE_NAME = "stadnik-2027-v8";
+const CACHE_NAME = "stadnik-2027-v9";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./calendar.html",
   "./stadnik-cover-2027(1).jpg",
-  "./style.css?v=20261223-7",
+  "./style.css",
   "./app.js",
   "./manifest.webmanifest",
   "./app-icon.svg",
@@ -15,7 +15,15 @@ const APP_SHELL = [
 self.addEventListener("install", event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_NAME);
-    await cache.addAll(APP_SHELL);
+    // Не срываем установку всего приложения из-за одного недоступного ресурса.
+    await Promise.all(APP_SHELL.map(async path => {
+      try {
+        const response = await fetch(path, { cache: "reload" });
+        if (response.ok) await cache.put(path, response);
+      } catch (error) {
+        console.warn("СТАДНИК: ресурс пока не закэширован:", path, error);
+      }
+    }));
     await self.skipWaiting();
   })());
 });
