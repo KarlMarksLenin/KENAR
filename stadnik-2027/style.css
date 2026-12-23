@@ -304,3 +304,62 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--hot);outline-offset
  .day-controls button{height:54px;padding:0 4px;border-radius:16px;font-size:clamp(11px,3.2vw,14px)}
 }
 @media(max-width:370px){.day-controls{gap:4px}.day-controls button{font-size:10px}}
+
+
+/* Compact single-screen day page, matching the approved Day 003 reference */
+.reminder-wrap{display:none!important}
+.top{
+  min-height:64px;
+  grid-template-columns:minmax(0,1fr) auto 48px;
+  gap:18px;
+}
+.top .brand{justify-self:start}
+.top>span{justify-self:center;white-space:nowrap}
+.menu-button{grid-column:3;grid-row:1;justify-self:end}
+.shell{width:min(100% - 48px,1040px)}
+.workspace{display:block}
+.calendar-panel{display:none!important}
+.day-panel{padding:0 0 20px}
+.art-wrap[hidden]{display:none!important}
+.art-wrap img{height:clamp(230px,34vw,390px)}
+.day-meta{padding:9px 8px;font-size:12px}
+.theme-label{margin:16px 8px 6px;font-size:13px}
+.day-panel h2{font-size:clamp(38px,5.2vw,58px);line-height:1.0}
+.thought{font-size:clamp(19px,2.4vw,24px);line-height:1.23;margin:12px 12px 16px}
+.reflection{padding:13px 17px 13px 20px;border-radius:17px}
+.reflection span,.action span{font-size:14px}
+.reflection p{font-size:clamp(19px,2.4vw,24px);line-height:1.2}
+.action{margin:18px 12px 0}
+.action p{font-size:clamp(17px,2vw,21px);line-height:1.25}
+.day-controls{margin:22px 0 0;gap:10px}
+.day-controls button{height:56px;border-radius:17px;font-size:15px}
+footer{display:none}
+@media(max-width:900px){
+ .top{min-height:58px;padding:0 14px;grid-template-columns:minmax(0,1fr) auto 38px;gap:10px}
+ .top .brand{font-size:clamp(18px,3.3vw,25px)}
+ .top>span{font-size:clamp(10px,1.8vw,13px)}
+ .menu-button{font-size:28px}
+ .shell{width:100%}
+ .art-wrap img{height:clamp(220px,39vw,330px)}
+ .day-meta{padding:10px 16px;font-size:10px}
+ .theme-label{margin:14px 16px 6px;font-size:12px}
+ .day-panel h2{margin:0 16px;font-size:clamp(34px,5.5vw,46px);line-height:1.0}
+ .thought{margin:11px 18px 14px;font-size:clamp(18px,2.8vw,21px);line-height:1.22}
+ .reflection{margin:0 14px;padding:12px 14px 12px 17px;border-left-width:6px;border-radius:16px}
+ .reflection span,.action span{font-size:13px}
+ .reflection p{font-size:clamp(18px,2.8vw,21px);line-height:1.18}
+ .action{margin:16px 18px 0}
+ .action p{font-size:clamp(17px,2.5vw,19px);line-height:1.22}
+ .day-controls{margin:20px 12px 0;gap:7px}
+ .day-controls button{height:52px;padding:0 4px;border-radius:15px;font-size:clamp(11px,1.8vw,14px)}
+}
+@media(max-width:390px){
+ .top{padding:0 9px;gap:6px}
+ .top .brand{font-size:18px}
+ .top>span{font-size:9px}
+ .art-wrap img{height:215px}
+ .day-panel h2{font-size:33px}
+ .thought{font-size:17px}
+ .day-controls{gap:5px}
+ .day-controls button{height:46px;font-size:10px}
+}
