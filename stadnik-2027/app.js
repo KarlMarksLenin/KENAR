@@ -3,7 +3,6 @@ const monthThemes=["Начать с вопроса","Проверить осно
 const dayArt={
   0:{src:"https://d2ol7oe51mr4n9.cloudfront.net/user_3Na5HhemQW93zWgIkmcxSFth9uN/e33dc94b-daf8-41a6-9d9f-0c900879e0a7.jpg",alt:"Путник остановился перед потоком людей, идущих одной дорогой — иллюстрация к теме самостоятельного вопроса."},
   1:{src:"https://d2ol7oe51mr4n9.cloudfront.net/user_3Na5HhemQW93zWgIkmcxSFth9uN/b93f7460-3f4c-4473-a5bd-6c84c7074887.jpg",alt:"Путник с компасом у развилки дорог — иллюстрация к теме собственного мнения."},
-  2:{src:"day-003-route.svg",alt:"Путник с собакой стоит на горной тропе перед развилкой, выбирая собственное направление на рассвете."}
 };
 const firstDays=[
   {
