@@ -1,4 +1,4 @@
-const CACHE_NAME = "stadnik-2027-v17";
+const CACHE_NAME = "stadnik-2027-v18";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -8,7 +8,10 @@ const APP_SHELL = [
   "./app.js",
   "./manifest.webmanifest",
   "./app-icon.svg",
-  "../assets/branding/ru/stadnik-icon.svg"
+  "../assets/branding/ru/stadnik-icon.svg",
+  "../images/day-01-question.svg",
+  "../images/day-02-opinion.svg",
+  "../images/day-03-route.svg"
 ];
 
 self.addEventListener("install", event => {
