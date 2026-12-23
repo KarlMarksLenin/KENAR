@@ -1,29 +1,29 @@
-name: Protect approved STADNIK pages
+name: Protect approved STADNIK days
 on:
   pull_request:
     branches: [main]
 permissions:
   contents: read
 jobs:
-  protect-approved-pages:
+  protect-approved-days:
     runs-on: ubuntu-latest
     steps:
       - name: Check out proposed changes
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Block edits to protected pages
+      - name: Block changes to approved days 1–14
         shell: bash
         run: |
           set -euo pipefail
           BASE="${{ github.event.pull_request.base.sha }}"
           HEAD="${{ github.event.pull_request.head.sha }}"
           changed="$(git diff --name-only "$BASE" "$HEAD")"
-          protected='^(index\.html|file_0000000098108246851e8e5a1dcd8f40\.png|stadnik-2027/app\.js|stadnik-2027/calendar\.html|stadnik-2027/style\.css)$'
+          protected='^(stadnik-2027/app\.js|stadnik-2027/(01-jan|02-feb|03-mar|04-apr|05-may|06-jun|07-jul|08-aug|09-sep|10-oct|11-nov|12-dec)\.jpg)$'
           blocked="$(printf '%s\n' "$changed" | grep -E "$protected" || true)"
           if [ -n "$blocked" ]; then
-            echo "::error::Protected STADNIK reference files were changed without approval."
+            echo "::error::Approved STADNIK days 1–14 are locked. Do not edit their text, mapping, or illustrations."
             printf '%s\n' "$blocked"
             exit 1
           fi
-          echo "Protected STADNIK reference files unchanged."
+          echo "Approved STADNIK days 1–14 unchanged."
