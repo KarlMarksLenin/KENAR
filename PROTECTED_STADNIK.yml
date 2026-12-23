@@ -1,5 +1,5 @@
 # Protected STADNIK reference files
-# Git blob SHA values captured from main on 2026-12-23.
+# Git blob SHA values updated on main on 2026-12-23 after explicit user authorization.
 # Do not change these entries without explicit authorization from Карлен.
 # Scope: zero page + first two calendar days (stored in app.js firstDays array).
 protected:
@@ -10,11 +10,11 @@ protected:
     blob_sha: 59e7a18a77a2e3c67ad92c878a0abd3ab8029452
     purpose: "Zero-page illustration"
   - path: stadnik-2027/app.js
-    blob_sha: 6a603680d00c186b8b0958d5cae2d47180edf5bd
+    blob_sha: 5e2e6af10cc288f8792735bfdf98191bd778ed25
     purpose: "Contains firstDays[0] and firstDays[1], the first two calendar days"
   - path: stadnik-2027/calendar.html
     blob_sha: a590519f5ea64be2fab2b9dd780b4aaa2e99bac9
     purpose: "Calendar page structure and script wiring"
   - path: stadnik-2027/style.css
-    blob_sha: 1d6f365ff00624898b2a074bb1270afe6d97b507
+    blob_sha: 44b48ffd03e280995ece31c1da676cb4204b82f5
     purpose: "Calendar visual layout"
