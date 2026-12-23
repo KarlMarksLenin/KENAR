@@ -2,18 +2,18 @@ const months=["ЯНВАРЬ","ФЕВРАЛЬ","МАРТ","АПРЕЛЬ","МАЙ"
 const monthThemes=["Начать с вопроса","Проверить основания","Услышать другого","Выйти из привычного","Не бояться сомнения","Отвечать за выбор","Смотреть внимательнее","Не путать мнение и факт","Думать самостоятельно","Пересмотреть вывод","Сохранить человеческое","Подвести честный итог"];
 const firstDays=[
   {
-    "topic": "Своя уверенность",
-    "title": "Не путай уверенность с правотой",
-    "thought": "Можно быть совершенно уверенным и всё же ошибаться. Сила мысли не в том, чтобы никогда не сомневаться, а в готовности проверить себя.",
-    "question": "В чём я уверен давно, но давно ли проверял основания?",
-    "action": "Выбери одно своё убеждение и найди факт, который способен его подтвердить или опровергнуть."
+    "topic": "Непослушный вопрос",
+    "title": "Если все согласны — это ещё не значит, что они правы",
+    "thought": "Привычное мнение легко принять за истину, особенно когда его повторяют все. Но согласие большинства не отменяет необходимости думать, спрашивать и проверять.",
+    "question": "А что, если всё не так, как принято считать?",
+    "action": "Задай один вопрос, который обычно не принято задавать. Не ради спора — чтобы разобраться."
   },
   {
-    "topic": "Факт и мнение",
-    "title": "Отдели увиденное от додуманного",
-    "thought": "Факт можно проверить. Мнение объясняет факт. Часто мы незаметно выдаём второе за первое — и спорим уже не о событии, а о собственной версии.",
-    "question": "Что в сегодняшней истории я действительно знаю, а что только предполагаю?",
-    "action": "В одном разговоре раздели фразами: «Я знаю…» и «Я думаю…»."
+    "topic": "Чужое мнение",
+    "title": "Чужое мнение — не инструкция к применению",
+    "thought": "Совет, привычка или уверенный голос могут подсказать направление, но не освобождают от собственного размышления. Выслушать другого — не значит передать ему право думать за тебя.",
+    "question": "Какое убеждение я принимаю только потому, что так думают окружающие?",
+    "action": "Выбери одно убеждение, которое давно не проверял, и найди его основания — не пересказ, а источник."
   },
   {
     "topic": "Чужое одобрение",
@@ -420,7 +420,7 @@ function normalizeText(s){return String(s||"").toLocaleLowerCase("ru").replace(/
 function checkDuplicates(){const seen=new Map(),issues=[];for(let i=0;i<firstDays.length;i++){const day=firstDays[i];for(const field of ["topic","title","thought","question","action"]){const value=normalizeText(day[field]);if(!value)issues.push({day:i+1,field,reason:"empty"});else{const key=value;if(seen.has(key))issues.push({field,days:[seen.get(key).day,i+1],reason:"exact duplicate",value:day[field]});else seen.set(key,{day:i+1,field})}}}const titles=new Map();for(let i=0;i<firstDays.length;i++){const key=normalizeText(firstDays[i].title);if(titles.has(key))issues.push({field:"title",days:[titles.get(key),i+1],reason:"duplicate title"});else titles.set(key,i+1)}if(issues.length)console.error("СТАДНИК: проверка повторов не пройдена",issues);else console.info("СТАДНИК: проверка пройдена — "+firstDays.length+" авторских дней, пустых полей и точных повторов нет");return issues}
 function entry(n){if(n<firstDays.length)return firstDays[n];return{topic:"Следующий авторский выпуск",title:"Этот день ещё не опубликован",thought:"Авторский материал для этой даты пока не готов. Здесь не подставляется случайный текст и не повторяется недельная заготовка.",question:"Какую мысль стоит проверить именно сегодня?",action:"День будет открыт после подготовки и автоматической проверки его текста."};}
 function drawCalendar(){ $("month-name").textContent=months[shownMonth];const grid=$("month-grid");grid.innerHTML="";const first=(monthStart(shownMonth).getDay()+6)%7,count=new Date(2027,shownMonth+1,0).getDate();for(let i=0;i<first;i++)grid.append(document.createElement("span"));for(let d=1;d<=count;d++){const n=Math.round((new Date(2027,shownMonth,d)-start)/86400000),b=document.createElement("button");b.textContent=d;b.className=n===selected?"selected":"";b.setAttribute("aria-label",d+" "+months[shownMonth].toLowerCase());b.addEventListener("click",()=>{selected=n;render();closeCalendar()});grid.append(b)}}
-function render(){const date=new Date(2027,0,1+selected),e=entry(selected),m=date.getMonth(),d=date.getDate();$("day-date").textContent=d+" "+months[m]+" 2027";$("day-index").textContent="ДЕНЬ "+pad(selected+1)+" / 365";$("header-day").textContent="ДЕНЬ "+pad(selected+1)+" / 365";$("theme-label").textContent="ТЕМА ДНЯ · "+e.topic.toUpperCase();$("day-title").textContent=e.title;$("day-thought").textContent=e.thought;$("day-question").textContent=e.question;$("day-action").textContent=e.action;$("art-wrap").hidden=false;$("month-art").src="./stadnik-cover-2027(1).jpg";$("month-art").alt="Путник выбирает собственный путь на развилке; толпа остаётся слева"; $("month-caption").textContent=months[m]+" · "+monthThemes[m].toUpperCase();shownMonth=m;drawCalendar();$("progress-count").textContent="ВЫБРАН ДЕНЬ "+(selected+1)+" ИЗ 365";$("progress-percent").textContent=Math.max(1,Math.round((selected+1)/365*100))+"%";$("progress-bar").style.width=((selected+1)/365*100)+"%"}
+function render(){const date=new Date(2027,0,1+selected),e=entry(selected),m=date.getMonth(),d=date.getDate();$("day-date").textContent=d+" "+months[m]+" 2027";$("day-index").textContent="ДЕНЬ "+pad(selected+1)+" / 365";$("header-day").textContent="ДЕНЬ "+pad(selected+1)+" / 365";$("theme-label").textContent="ТЕМА ДНЯ · "+e.topic.toUpperCase();$("day-title").textContent=e.title;$("day-thought").textContent=e.thought;$("day-question").textContent=e.question;$("day-action").textContent=e.action;$("art-wrap").hidden=false;$("month-art").src="./stadnik-cover-2027(1).jpg";$("month-art").alt="Путник выбирает собственный путь на развилке; толпа остаётся слева"; $("month-caption").textContent="ДЕНЬ "+pad(selected+1)+" · "+e.topic.toUpperCase();shownMonth=m;drawCalendar();$("progress-count").textContent="ВЫБРАН ДЕНЬ "+(selected+1)+" ИЗ 365";$("progress-percent").textContent=Math.max(1,Math.round((selected+1)/365*100))+"%";$("progress-bar").style.width=((selected+1)/365*100)+"%"}
 function move(delta){selected=Math.max(0,Math.min(364,selected+delta));render()}
 function openCalendar(){document.body.classList.add("calendar-open");$("calendar-toggle").setAttribute("aria-expanded","true")}
 function closeCalendar(){document.body.classList.remove("calendar-open");$("calendar-toggle").setAttribute("aria-expanded","false")}
