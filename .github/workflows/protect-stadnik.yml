@@ -1,0 +1,29 @@
+name: Protect approved STADNIK pages
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  protect-approved-pages:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out proposed changes
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Block edits to protected pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          BASE="${{ github.event.pull_request.base.sha }}"
+          HEAD="${{ github.event.pull_request.head.sha }}"
+          changed="$(git diff --name-only "$BASE" "$HEAD")"
+          protected='^(index\.html|file_0000000098108246851e8e5a1dcd8f40\.png|stadnik-2027/app\.js|stadnik-2027/calendar\.html|stadnik-2027/style\.css)$'
+          blocked="$(printf '%s\n' "$changed" | grep -E "$protected" || true)"
+          if [ -n "$blocked" ]; then
+            echo "::error::Protected STADNIK reference files were changed without approval."
+            printf '%s\n' "$blocked"
+            exit 1
+          fi
+          echo "Protected STADNIK reference files unchanged."
