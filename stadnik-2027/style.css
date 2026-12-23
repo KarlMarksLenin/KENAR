@@ -84,3 +84,13 @@
 .reminder-panel button{background:var(--hot);color:#17191c;border:0;padding:10px}
 .reminder-panel p{margin:0;color:var(--muted);font:10px/1.45 system-ui,sans-serif}
 @media(max-width:800px){#reminder-toggle{font-size:9px;padding:6px 7px}.reminder-panel{right:-55px;top:calc(100% + 7px)}}
+
+
+/* Исправление мобильной прокрутки: контент не должен обрезать нижние кнопки. */
+@media(max-width:800px){
+  html,body{height:auto;min-height:100%;overflow-x:hidden;overflow-y:auto}
+  .shell{height:auto;min-height:calc(100svh - 42px);overflow:visible}
+  .workspace{flex:0 0 auto;min-height:0;overflow:visible}
+  .day-panel{height:auto;min-height:calc(100svh - 100px);overflow:visible;justify-content:flex-start;padding-bottom:18px}
+  .day-controls{margin-top:18px;padding-top:8px}
+}
