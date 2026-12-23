@@ -1,20 +1,52 @@
-# Protected STADNIK reference files
-# Git blob SHA values updated on main on 2026-12-23 after explicit user authorization.
-# Do not change these entries without explicit authorization from Карлен.
-# Scope: zero page + first two calendar days (stored in app.js firstDays array).
+# Approved STADNIK content — do not alter without explicit user authorization.
+# Scope: calendar days 1–14, including their text, illustration mapping and image files.
+# app.js is intentionally protected as a whole because it contains approved firstDays
+# and dayArt entries; edits to later days must be made in a separate data file first.
 protected:
-  - path: index.html
-    blob_sha: 836e66b693e7e956249b7b589f7378313db8912f
-    purpose: "Zero page — approved man-and-woman illustration and entry button"
-  - path: file_0000000098108246851e8e5a1dcd8f40.png
-    blob_sha: 59e7a18a77a2e3c67ad92c878a0abd3ab8029452
-    purpose: "Zero-page illustration"
-  - path: stadnik-2027/app.js
-    blob_sha: 5e2e6af10cc288f8792735bfdf98191bd778ed25
-    purpose: "Contains firstDays[0] and firstDays[1], the first two calendar days"
-  - path: stadnik-2027/calendar.html
-    blob_sha: a590519f5ea64be2fab2b9dd780b4aaa2e99bac9
-    purpose: "Calendar page structure and script wiring"
-  - path: stadnik-2027/style.css
-    blob_sha: 44b48ffd03e280995ece31c1da676cb4204b82f5
-    purpose: "Calendar visual layout"
+  calendar_days: "1-14"
+  rules:
+    - "Do not edit firstDays entries 0 through 13."
+    - "Do not edit dayArt entries 0 through 13."
+    - "Do not replace, rename, recompress, or overwrite the 12 assigned JPEG files."
+    - "Do not change calendar rendering or navigation in app.js while these approved entries remain embedded there."
+    - "Any future-day content must be stored separately from this protected baseline."
+  files:
+    - path: stadnik-2027/app.js
+      blob_sha: 34ed123bd82c3d7d059a9eb896523868fe485ce6
+      purpose: "Approved content and illustration mapping for days 1–14; entire file protected until content is separated."
+    - path: stadnik-2027/01-jan.jpg
+      blob_sha: 93c75ac7969bf659d197d6a38d37bbb73806e250
+      purpose: "Approved illustration assigned to day 3."
+    - path: stadnik-2027/02-feb.jpg
+      blob_sha: 57d38aacd816caf7a9e593c96b9bb99624b1dc3b
+      purpose: "Approved illustration assigned to day 4."
+    - path: stadnik-2027/03-mar.jpg
+      blob_sha: 943976a1d3e0189251dba1564a541d284f829234
+      purpose: "Approved illustration assigned to day 5."
+    - path: stadnik-2027/04-apr.jpg
+      blob_sha: 6411d6868c37f60eaaae2fc43676c41c625b8c07
+      purpose: "Approved illustration assigned to day 6."
+    - path: stadnik-2027/05-may.jpg
+      blob_sha: 139394a962d2cc57c916aca58c7cafe5b3504f04
+      purpose: "Approved illustration assigned to day 7."
+    - path: stadnik-2027/06-jun.jpg
+      blob_sha: c772ec7ae14cc49496d8fce760c199787319cee4
+      purpose: "Approved illustration assigned to day 8."
+    - path: stadnik-2027/07-jul.jpg
+      blob_sha: 0c2a834b7ff81527bb93e72ae4991f78f9b7fcef
+      purpose: "Approved illustration assigned to day 9."
+    - path: stadnik-2027/08-aug.jpg
+      blob_sha: 38f18e0adbd8ad9f6784e794bf9d1b9b26ca5063
+      purpose: "Approved illustration assigned to day 10."
+    - path: stadnik-2027/09-sep.jpg
+      blob_sha: 98c522ec996efee802d1543a6dd66742fc2412f7
+      purpose: "Approved illustration assigned to day 11."
+    - path: stadnik-2027/10-oct.jpg
+      blob_sha: 0eea453f6c3cb273d0e5abe176e6008807b7a8d1
+      purpose: "Approved illustration assigned to day 12."
+    - path: stadnik-2027/11-nov.jpg
+      blob_sha: 3c4c40ddce9186233443df837eb5fe0262575a93
+      purpose: "Approved illustration assigned to day 13."
+    - path: stadnik-2027/12-dec.jpg
+      blob_sha: d90483d723d907397390587804c36f443d7eaee4
+      purpose: "Approved illustration assigned to day 14."
