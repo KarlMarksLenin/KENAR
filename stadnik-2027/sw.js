@@ -1,4 +1,4 @@
-const CACHE_NAME = "stadnik-2027-v29-art-loadfix";
+const CACHE_NAME = "stadnik-2027-v30-monthly-jpg";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -7,9 +7,18 @@ const APP_SHELL = [
   "./app.js",
   "./manifest.webmanifest",
   "./app-icon.svg",
-  "./art/03.jpg",
-  "./art/04.jpg",
-  "./art/05.jpg",
+  "./01-jan.jpg",
+  "./02-feb.jpg",
+  "./03-mar.jpg",
+  "./04-apr.jpg",
+  "./05-may.jpg",
+  "./06-jun.jpg",
+  "./07-jul.jpg",
+  "./08-aug.jpg",
+  "./09-sep.jpg",
+  "./10-oct.jpg",
+  "./11-nov.jpg",
+  "./12-dec.jpg",
 ];
 
 self.addEventListener("install", event => {
