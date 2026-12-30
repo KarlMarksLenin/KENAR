@@ -1,4 +1,4 @@
-const CACHE_NAME = "stadnik-2027-v33-day15-illustration";
+const CACHE_NAME = "stadnik-2027-v34-swipe-navigation";
 const APP_SHELL = [
   "./",
   "./index.html",
