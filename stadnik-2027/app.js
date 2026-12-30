@@ -442,7 +442,24 @@ function move(delta){selected=Math.max(0,Math.min(364,selected+delta));render()}
 function openCalendar(){document.body.classList.add("calendar-open");$("calendar-toggle").setAttribute("aria-expanded","true")}
 function closeCalendar(){document.body.classList.remove("calendar-open");$("calendar-toggle").setAttribute("aria-expanded","false")}
 $("calendar-toggle").addEventListener("click",()=>document.body.classList.contains("calendar-open")?closeCalendar():openCalendar());$("header-calendar").addEventListener("click",openCalendar);
-$("prev-month").addEventListener("click",()=>{shownMonth=Math.max(0,shownMonth-1);selected=Math.round((monthStart(shownMonth)-start)/86400000);render()});$("next-month").addEventListener("click",()=>{shownMonth=Math.min(11,shownMonth+1);selected=Math.round((monthStart(shownMonth)-start)/86400000);render()});$("yesterday").addEventListener("click",()=>move(-1));$("tomorrow").addEventListener("click",()=>move(1));$("today").addEventListener("click",()=>{const n=new Date();selected=n.getFullYear()===2027?Math.max(0,Math.min(364,Math.floor((new Date(2027,n.getMonth(),n.getDate())-start)/86400000))):0;render()});function closeReminder(){$("reminder-panel").hidden=true;$("reminder-toggle").setAttribute("aria-expanded","false")}
+$("prev-month").addEventListener("click",()=>{shownMonth=Math.max(0,shownMonth-1);selected=Math.round((monthStart(shownMonth)-start)/86400000);render()});$("next-month").addEventListener("click",()=>{shownMonth=Math.min(11,shownMonth+1);selected=Math.round((monthStart(shownMonth)-start)/86400000);render()});
+// Листание дней пальцем: горизонтальный жест меняет день, вертикальный остаётся прокруткой.
+const swipeArea=document.querySelector(".day-panel");
+let swipeStart=null;
+swipeArea.addEventListener("pointerdown",event=>{
+  if(event.pointerType==="mouse"||event.target.closest("button,a"))return;
+  swipeStart={x:event.clientX,y:event.clientY};
+});
+swipeArea.addEventListener("pointerup",event=>{
+  if(!swipeStart)return;
+  const dx=event.clientX-swipeStart.x,dy=event.clientY-swipeStart.y;
+  swipeStart=null;
+  if(Math.abs(dx)>=55&&Math.abs(dx)>Math.abs(dy)*1.25){
+    move(dx<0?1:-1);
+  }
+});
+swipeArea.addEventListener("pointercancel",()=>{swipeStart=null});
+function closeReminder(){$("reminder-panel").hidden=true;$("reminder-toggle").setAttribute("aria-expanded","false")}
 $("reminder-toggle").addEventListener("click",()=>{const panel=$("reminder-panel"),open=panel.hidden;panel.hidden=!open;$("reminder-toggle").setAttribute("aria-expanded",String(open))});
 $("reminder-add").addEventListener("click",()=>{const time=$("reminder-time").value||"09:00",parts=time.split(":").map(Number),hh=String(parts[0]).padStart(2,"0"),mm=String(parts[1]).padStart(2,"0"),startTime=hh+mm+"00",endTotal=parts[0]*60+parts[1]+10,endDate=endTotal>=1440?"20270102":"20270101",endHour=String(Math.floor(endTotal%1440/60)).padStart(2,"0"),endMinute=String(endTotal%60).padStart(2,"0"),endTime=endHour+endMinute+"00";const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//KENAR//STADNIK 2027//RU","CALSCALE:GREGORIAN","BEGIN:VEVENT","UID:stadnik-2027-daily@kenar","DTSTAMP:20261223T000000Z","DTSTART:20270101T"+startTime,"DTEND:"+endDate+"T"+endTime,"RRULE:FREQ=DAILY;UNTIL=20271231T235959","SUMMARY:СТАДНИК — мысль и действие дня","DESCRIPTION:Открой СТАДНИК 2027. Прочитай мысль дня, ответь на вопрос и выполни маленькое действие.\nhttps://karlmarkslenin.github.io/KENAR/stadnik-2027/","BEGIN:VALARM","TRIGGER:PT0M","ACTION:DISPLAY","DESCRIPTION:Пора открыть СТАДНИК","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");const blob=new Blob([ics],{type:"text/calendar;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="stadnik-2027-reminder.ics";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);closeReminder()});
 checkDuplicates();render();
