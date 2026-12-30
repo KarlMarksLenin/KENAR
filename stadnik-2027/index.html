@@ -11,11 +11,13 @@
 <meta name="description" content="СТАДНИК 2027 — НЕ ПО ИНЕРЦИИ. СВОЁ СОЗНАНИЕ ВНУТРИ ЛЮБОЙ СИСТЕМЫ.">
 <title>СТАДНИК 2027 — НЕ ПО ИНЕРЦИИ</title>
 <style>
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;min-height:100%;background:#11151b;color:#f3f0e9;font-family:system-ui,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;min-height:100%;background:#11151b;color:#f3f0e9;font-family:system-ui,sans-serif}
 body{min-height:100svh;overflow:hidden}
-main{position:relative;width:100%;height:100svh;min-height:100svh;display:flex;align-items:flex-end;justify-content:center;padding:0}
-img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center}
-a{position:relative;z-index:1;margin:0 0 max(24px,env(safe-area-inset-bottom));color:#f3f0e9;text-decoration:none;background:rgba(17,21,27,.72);border:1px solid rgba(243,240,233,.65);border-radius:999px;padding:14px 24px;font-size:12px;font-weight:700;letter-spacing:.12em;backdrop-filter:blur(8px)}
+main{position:relative;isolation:isolate;width:100%;height:100svh;min-height:100svh;display:flex;align-items:flex-end;justify-content:center;padding:0;overflow:hidden;background:#11151b}
+main::before{content:"";position:absolute;inset:-24px;z-index:-1;background:url("stadnik-cover-2027(1).jpg") center/cover no-repeat;filter:blur(18px) brightness(.48);transform:scale(1.06)}
+img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+a{position:relative;z-index:1;margin:0 0 max(24px,env(safe-area-inset-bottom));color:#f3f0e9;text-decoration:none;background:rgba(17,21,27,.78);border:1px solid rgba(243,240,233,.65);border-radius:999px;padding:14px 24px;font-size:12px;font-weight:700;letter-spacing:.12em;backdrop-filter:blur(8px)}
 a:focus-visible{outline:2px solid #e6a17f;outline-offset:4px}
 </style>
 <script src="pwa-register.js" defer></script>
