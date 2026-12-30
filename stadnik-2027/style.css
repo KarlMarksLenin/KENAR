@@ -454,3 +454,9 @@ body.day-compact-page footer{display:none}
   body.day-compact-page .thought{font-size:14px}
   body.day-compact-page .day-controls button{font-size:9px}
 }
+
+
+/* Навигация по дням — свайп; календарь остаётся отдельной кнопкой. */
+.day-controls{display:flex;justify-content:flex-start;gap:0;margin-top:16px}
+.day-controls #calendar-toggle{display:block;min-width:116px;height:42px;padding:0 16px;font:12px system-ui,sans-serif}
+.day-panel{touch-action:pan-y}
