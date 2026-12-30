@@ -1,4 +1,4 @@
-const CACHE_NAME = "stadnik-2027-v32-day-03-14-illustrations";
+const CACHE_NAME = "stadnik-2027-v33-day15-illustration";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -19,6 +19,7 @@ const APP_SHELL = [
   "./10-oct.jpg",
   "./11-nov.jpg",
   "./12-dec.jpg",
+  "./file_0000000011549246bb5b8d61219c2f0f.png",
 ];
 
 self.addEventListener("install", event => {
